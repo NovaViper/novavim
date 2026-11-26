@@ -18,8 +18,8 @@ mnw.lib.wrap pkgs {
     src = pkgs.fetchFromGitHub {
       owner = "neovim";
       repo = "neovim";
-      rev = "5a53f3bb9e41e5d2866545323d6fd0d160dc31c4";
-      hash = "sha256-mJ+1uOB5L1ulhOFyZXWIpLaJwUgpkgRRq8cqk/En58s="; # pkgs.lib.fakeHash;
+      rev = "ffbd283ed50a733f1180eafa249f66387f8ddab8";
+      hash = "sha256-UuDgoW8jlgqTH/zvu+MrlCojqQAybOVEIBTlUudGZ7U="; # pkgs.lib.fakeHash;
     };
   });
   initLua = ''
