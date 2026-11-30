@@ -1,9 +1,6 @@
 {
   inputs = {
-    # TODO: Remove when https://github.com/NixOS/nixpkgs/pull/590854 and
-    # https://github.com/NixOS/nixpkgs/pull/586339 arrive to unstable
-    nixpkgs.url = "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.zst";
-    # nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
     mnw.url = "github:Gerg-L/mnw";
   };
 
