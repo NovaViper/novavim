@@ -4,6 +4,22 @@ require("gitsigns").setup()
 -- Enhance Neovim's native comments
 require("ts-comments").setup()
 
+-- TODO: rainbow-delimiters references annotation_type, which is absent in the KDL v2 parser.
+-- Override the query for both standalone KDL and injected KDL; wait til upstream provides a fix
+vim.treesitter.query.set(
+  "kdl",
+  "rainbow-delimiters",
+  [[
+    (node_children
+      "{" @delimiter
+      "}" @delimiter @sentinel) @container
+
+    (type
+      "(" @delimiter
+      ")" @delimiter @sentinel) @container
+  ]]
+)
+
 -- No, that's not a typo, the string has setup in it
 require("rainbow-delimiters.setup").setup({
   highlight = {
