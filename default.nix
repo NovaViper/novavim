@@ -11,17 +11,7 @@ mnw.lib.wrap pkgs {
     "vi"
     "vim"
   ];
-  # neovim = pkgs.neovim-unwrapped;
-  neovim = pkgs.neovim-unwrapped.overrideAttrs (oldAttrs: {
-    doCheck = false;
-    doInstallCheck = false;
-    src = pkgs.fetchFromGitHub {
-      owner = "neovim";
-      repo = "neovim";
-      rev = "ffbd283ed50a733f1180eafa249f66387f8ddab8";
-      hash = "sha256-UuDgoW8jlgqTH/zvu+MrlCojqQAybOVEIBTlUudGZ7U="; # pkgs.lib.fakeHash;
-    };
-  });
+  neovim = pkgs.neovim-unwrapped;
   initLua = ''
     require("init")
   '';
